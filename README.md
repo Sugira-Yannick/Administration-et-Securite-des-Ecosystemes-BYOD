@@ -1,22 +1,23 @@
-﻿# Module Académique : Administration et Sécurité des Écosystèmes BYOD
+# Administration et sécurité des écosystèmes BYOD
 
-## Vue d'ensemble
-Ressource academique sur la gouvernance, la securisation et l'exploitation des environnements BYOD en entreprise.
+Accueillir des terminaux personnels dans le SI sans perdre le contrôle des données de l'entreprise.
 
-## Positionnement
-- Categorie : Repository technique
-- Role : ressource publiee dans l'ecosysteme Github-Nouveau-Modele, avec une structure HTML harmonisee.
-- Publication cible : [https://sugira-yannick.github.io/Administration-et-Securite-des-Ecosystemes-BYOD](https://sugira-yannick.github.io/Administration-et-Securite-des-Ecosystemes-BYOD)
+**Lire le cours :** https://sugira-yannick.github.io/Administration-et-Securite-des-Ecosystemes-BYOD/
 
-## Contenu
-- Structure : 1 fichier(s) HTML au niveau du repository.
-- Point d'entree principal : index.html quand il est present.
-- Objectif : proposer un contenu lisible, utile et professionnel pour la pedagogie, la reference technique et la valorisation du parcours.
+## Au programme
 
-## Utilisation
-1. Ouvrir la version publiee via GitHub Pages.
-2. Parcourir les sections HTML selon le besoin : apprentissage, revision, demonstration ou consultation rapide.
-3. Revenir au portail principal pour naviguer vers les autres repositories.
+- Cycle de vie d'un appareil personnel, de l'enrôlement au retrait
+- Authentification et contrôle d'accès réseau (NAC, 802.1X)
+- MDM, MAM et conteneurisation des données
+- Chiffrement des appareils et des flux
+- Cadre juridique, RGPD et compromis vie privée / sécurité
 
-## Intention
-Ce repository fait partie d'un ensemble plus large consacre a l'administration systeme et reseau, a la securite, au cloud hybride et aux pratiques DevOps. Le but est de construire une presence web claire, coherente et credible pour des usages pedagogiques, techniques et recrutement.
+## Organisation
+
+Chaque module suit le même fil : une analogie pour poser le modèle mental, l'architecture, les mécanismes internes pas à pas, les protocoles et outils, les erreurs de raisonnement courantes, la façon d'aborder un incident, puis une synthèse à retenir et des pistes pour aller plus loin.
+
+Le support de cours d'origine est disponible en PDF : [`administrer-peripheriques-byod.pdf`](administrer-peripheriques-byod.pdf).
+
+## Licence
+
+Contenu sous licence [CC BY-NC-SA 4.0](LICENSE) : réutilisation libre en citant la source, sans usage commercial, et partage dans les mêmes conditions.
